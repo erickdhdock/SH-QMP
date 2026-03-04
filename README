@@ -1,0 +1,153 @@
+========================================
+ STATISTICS FOR CLASS A (Child1.Diarrhea == 1)
+========================================
+
+--- HH.Age ---
+Range:      15 to 37
+Average:    28.68
+Dispersion: 3.79 (Standard Deviation)
+
+--- Child1.Age ---
+Range:      0 to 5
+Average:    2.89
+Dispersion: 1.55 (Standard Deviation)
+
+--- Child.Number ---
+Range:      1 to 5
+Average:    2.32
+Dispersion: 1.04 (Standard Deviation)
+
+--- HH.Sex ---
+1: 250 (71.8%)
+2: 98 (28.2%)
+
+
+--- Child1.Sex ---
+2: 176 (50.6%)
+1: 172 (49.4%)
+
+
+--- HH.Marital.Status ---
+1: 311 (89.4%)
+4: 17 (4.9%)
+2: 14 (4.0%)
+3: 6 (1.7%)
+
+
+--- HH.Education ---
+3: 90 (25.9%)
+4: 80 (23.0%)
+2: 56 (16.1%)
+5: 54 (15.5%)
+1: 35 (10.1%)
+6: 33 (9.5%)
+
+
+--- Residence ---
+1: 333 (95.7%)
+0: 15 (4.3%)
+
+
+--- Water.Treatment ---
+0: 234 (67.2%)
+1: 114 (32.8%)
+
+
+--- Water.Source ---
+0: 230 (66.1%)
+1: 118 (33.9%)
+
+
+--- Safe.Sanitation ---
+0: 238 (68.4%)
+1: 110 (31.6%)
+
+
+--- Soap ---
+0: 287 (82.5%)
+1: 61 (17.5%)
+
+
+--- Household_Wealth ---
+5: 200 (57.5%)
+4: 114 (32.8%)
+1: 20 (5.7%)
+2: 14 (4.0%)
+
+
+========================================
+ STATISTICS FOR CLASS B (Child1.Diarrhea == 0)
+========================================
+
+--- HH.Age ---
+Range:      16 to 40
+Average:    28.78
+Dispersion: 4.11 (Standard Deviation)
+
+--- Child1.Age ---
+Range:      0 to 5
+Average:    2.79
+Dispersion: 1.61 (Standard Deviation)
+
+--- Child.Number ---
+Range:      1 to 5
+Average:    2.21
+Dispersion: 1.03 (Standard Deviation)
+
+--- HH.Sex ---
+1: 439 (67.3%)
+2: 213 (32.7%)
+
+
+--- Child1.Sex ---
+1: 342 (52.5%)
+2: 310 (47.5%)
+
+
+--- HH.Marital.Status ---
+1: 576 (88.3%)
+4: 42 (6.4%)
+2: 26 (4.0%)
+3: 8 (1.2%)
+
+
+--- HH.Education ---
+4: 173 (26.5%)
+3: 171 (26.2%)
+5: 97 (14.9%)
+2: 96 (14.7%)
+1: 71 (10.9%)
+6: 44 (6.7%)
+
+
+--- Residence ---
+1: 588 (90.2%)
+0: 64 (9.8%)
+
+
+--- Water.Treatment ---
+1: 333 (51.1%)
+0: 319 (48.9%)
+
+
+--- Water.Source ---
+1: 424 (65.0%)
+0: 228 (35.0%)
+
+
+--- Safe.Sanitation ---
+0: 481 (73.8%)
+1: 171 (26.2%)
+
+
+--- Soap ---
+1: 600 (92.0%)
+0: 52 (8.0%)
+
+
+--- Household_Wealth ---
+3: 200 (30.7%)
+2: 186 (28.5%)
+1: 180 (27.6%)
+4: 86 (13.2%)
+
